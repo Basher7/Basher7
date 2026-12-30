@@ -7,23 +7,13 @@ I am a Senior Software Engineer with **7+ years of experience** designing, build
 
 ---
 
-### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/bashersarkar](https://www.linkedin.com/in/bashersarkar)
-- **GitHub:** [github.com/Basher7](https://github.com/Basher7)
-- **Email:** [bashersharkar7@gmail.com](mailto:bashersharkar7@gmail.com)
-
-## 📄 Resume 
-[![Resume](https://img.shields.io/badge/Resume-Download-blue?logo=read-the-docs)](https://drive.google.com/file/d/1qJLA65nTbXvoctB9KUPL7QSRWKvHkTOw/view)
-
----
-
 ### 🛠️ Tech Stack & Skills
 
 **Backend Engineering**  
 `C#` `•` `.NET 8` `•` `ASP.NET Core` `•` `ASP.NET` `•` `RESTful Web API` `•` `Entity Framework` `•` `Dapper` `•` `ADO.NET` `•` `Node.js` `•` `Fastify` `•` `MVC` `•` `Clean Architecture` `•` `CQRS` `•` `MediatR`
 
 **Frontend & Mobile**  
-`Angular (10, 17)` `•` `AngularJS` `•` `TypeScript` `•` `JavaScript` `•` `jQuery` `•` `AJAX` `•` `HTML5` `•` `CSS3` `•` `Bootstrap` `•` `Tailwind CSS` `•` `Flutter`
+`Angular 17+` `•` `AngularJS` `•` `TypeScript` `•` `JavaScript` `•` `jQuery` `•` `AJAX` `•` `HTML5` `•` `CSS3` `•` `Bootstrap` `•` `Tailwind CSS` `•` `Flutter`
 
 **Databases & Messaging**  
 `Oracle` `•` `MySQL` `•` `PostgreSQL` `•` `Microsoft SQL Server (MSSQL)` `•` `Azure Cosmos DB` `•` `Redis` `•` `Apache Kafka`
@@ -71,3 +61,13 @@ I am a Senior Software Engineer with **7+ years of experience** designing, build
 - **Enterprise System Analysis & Design with C# .NET** — *IsDB-BISEW IT Scholarship*, Dhaka
 - **MSc in Mathematics** — *National University*, Dhaka
 - **Web Application Development – .NET** — *BASIS Institute of Technology & Management (BITM)* (2018)
+
+---
+
+### 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/bashersarkar](https://www.linkedin.com/in/bashersarkar)
+- **GitHub:** [github.com/Basher7](https://github.com/Basher7)
+- **Email:** [bashersharkar7@gmail.com](mailto:bashersharkar7@gmail.com)
+
+## 📄 Resume 
+[![Resume](https://img.shields.io/badge/Resume-Download-blue?logo=read-the-docs)](https://drive.google.com/file/d/1qJLA65nTbXvoctB9KUPL7QSRWKvHkTOw/view)
