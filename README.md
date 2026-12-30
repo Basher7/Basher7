@@ -12,6 +12,9 @@ I am a Senior Software Engineer with **7+ years of experience** designing, build
 - **GitHub:** [github.com/Basher7](https://github.com/Basher7)
 - **Email:** [bashersharkar7@gmail.com](mailto:bashersharkar7@gmail.com)
 
+## 📄 Resume 
+[![Resume](https://img.shields.io/badge/Resume-Download-blue?logo=read-the-docs)](https://drive.google.com/file/d/1qJLA65nTbXvoctB9KUPL7QSRWKvHkTOw/view)
+
 ---
 
 ### 🛠️ Tech Stack & Skills
